@@ -1,0 +1,1709 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit Abril na Escola — Sítio, Indígenas e Tiradentes</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- UTMify Scripts -->
+    <script>
+        window.pixelId = "69de983d99e40aeaf2692c86";
+        var a = document.createElement("script");
+        a.setAttribute("async", "");
+        a.setAttribute("defer", "");
+        a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+        document.head.appendChild(a);
+    </script>
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck
+        data-utmify-prevent-subids async defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        :root {
+            --grape: #7c3aed;
+            --grape-light: #ede9fe;
+            --grape-dark: #4c1d95;
+            --grape-mid: #6d28d9;
+            --green: #059669;
+            --green-light: #d1fae5;
+            --amber: #b45309;
+            --amber-light: #fef3c7;
+            --rose: #be123c;
+            --rose-light: #ffe4e6;
+            --teal: #0d9488;
+            --teal-light: #ccfbf1;
+            --txt: #0f0f1a;
+            --txt2: #3d3d4d;
+            --txt3: #9090a0;
+            --border: #ddd6fe;
+            --bg: #f8f7ff;
+            --white: #fff;
+            --radius: 16px;
+            --shadow-sm: 0 2px 8px rgba(109, 40, 217, .08);
+            --shadow-md: 0 6px 24px rgba(109, 40, 217, .14);
+            --shadow-lg: 0 12px 40px rgba(109, 40, 217, .2);
+        }
+
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            color: var(--txt);
+            background: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .hero {
+            background: linear-gradient(145deg, #f5f0ff 0%, #ede9fe 50%, #e8f0ff 100%);
+            border-bottom: 1px solid var(--border);
+            padding: 3.5rem 1.5rem 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 280px;
+            height: 280px;
+            background: radial-gradient(circle, rgba(124, 58, 237, .12) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -80px;
+            left: -40px;
+            width: 240px;
+            height: 240px;
+            background: radial-gradient(circle, rgba(5, 150, 105, .08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .badge-row {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            font-size: 11.5px;
+            font-weight: 700;
+            padding: 5px 14px;
+            border-radius: 999px;
+            letter-spacing: .3px;
+            gap: 4px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, .06);
+        }
+
+        .b-sitio {
+            background: #fffbeb;
+            color: #92400e;
+            border: 1.5px solid #fcd34d;
+        }
+
+        .b-ind {
+            background: #ecfdf5;
+            color: #065f46;
+            border: 1.5px solid #6ee7b7;
+        }
+
+        .b-tira {
+            background: #fff1f2;
+            color: #9f1239;
+            border: 1.5px solid #fda4af;
+        }
+
+        .hero h1 {
+            font-size: clamp(24px, 6vw, 38px);
+            font-weight: 800;
+            line-height: 1.2;
+            max-width: 600px;
+            margin: 0 auto 1rem;
+            color: var(--grape-dark);
+            letter-spacing: -.5px;
+        }
+
+        .hero h1 em {
+            font-style: normal;
+            color: var(--green);
+            position: relative;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: var(--txt2);
+            max-width: 500px;
+            margin: 0 auto 1.75rem;
+            line-height: 1.7;
+        }
+
+        /* ── VSL ── */
+        .vsl-wrap {
+            margin: 1.5rem auto 1.5rem;
+            max-width: 360px;
+            width: 100%;
+        }
+
+        .vsl-box {
+            position: relative;
+            width: 100%;
+            padding-top: 177.78%;
+            /* 9:16 */
+            background: #1a0d2e;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 0 0 3px var(--grape), 0 8px 32px rgba(107, 63, 160, .35);
+        }
+
+        .vsl-placeholder {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            color: rgba(255, 255, 255, .5);
+            font-size: 13px;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .vsl-placeholder .play-ico {
+            font-size: 48px;
+            opacity: .6;
+        }
+
+        /* ── CAROUSEL ── */
+        .carousel-wrap {
+            margin: 1.5rem 0 0;
+            overflow: hidden;
+            border-radius: 14px;
+        }
+
+        .carousel-track {
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            padding-bottom: 8px;
+            scrollbar-width: none;
+        }
+
+        .carousel-track::-webkit-scrollbar {
+            display: none;
+        }
+
+        .carousel-slide {
+            flex: 0 0 220px;
+            height: 220px;
+            background: var(--grape-light);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            scroll-snap-align: start;
+            color: var(--grape-dark);
+            font-size: 12px;
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            transition: transform .2s;
+            overflow: hidden;
+        }
+
+        .carousel-slide:hover {
+            transform: scale(1.02);
+        }
+
+        .carousel-slide .slide-ico {
+            font-size: 32px;
+        }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 10px;
+        }
+
+        .carousel-dots span {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--border);
+            display: inline-block;
+            transition: background .3s;
+        }
+
+        .carousel-dots span.active {
+            background: var(--grape);
+        }
+
+        /* ── BUTTONS (purple animated) ── */
+        .hero-cta,
+        .plan-btn,
+        .btn-fill,
+        .btn-out,
+        .urg-cta {
+            transition: transform .15s, box-shadow .15s, background .15s, opacity .15s;
+        }
+
+        .hero-cta {
+            display: inline-block;
+            background: var(--grape);
+            color: #fff;
+            font-size: 16px;
+            font-weight: 700;
+            padding: 15px 38px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 4px 18px rgba(107, 63, 160, .45);
+            animation: pulse-btn 2.2s infinite;
+        }
+
+        .hero-cta:hover {
+            background: var(--grape-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(107, 63, 160, .55);
+            animation: none;
+        }
+
+        @keyframes pulse-btn {
+
+            0%,
+            100% {
+                box-shadow: 0 4px 18px rgba(107, 63, 160, .45);
+            }
+
+            50% {
+                box-shadow: 0 4px 28px rgba(107, 63, 160, .75), 0 0 0 6px rgba(107, 63, 160, .12);
+            }
+        }
+
+        .trust {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1.25rem;
+            font-size: 13px;
+            color: var(--txt3);
+            flex-wrap: wrap;
+        }
+
+        .trust span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .trust span::before {
+            content: "✓";
+            color: var(--green);
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .datas-bar {
+            background: linear-gradient(135deg, var(--grape-dark) 0%, var(--grape) 100%);
+            padding: 1.5rem 1.25rem;
+        }
+
+        .datas-inner {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .data-pill {
+            background: rgba(255, 255, 255, .12);
+            border: 1px solid rgba(255, 255, 255, .2);
+            border-radius: 14px;
+            padding: .85rem 1.25rem;
+            text-align: center;
+            min-width: 160px;
+            backdrop-filter: blur(6px);
+            transition: transform .2s, background .2s;
+        }
+
+        .data-pill:hover {
+            background: rgba(255, 255, 255, .2);
+            transform: translateY(-3px);
+        }
+
+        .data-pill .day {
+            font-size: 20px;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: -.3px;
+        }
+
+        .data-pill .label {
+            font-size: 12px;
+            color: rgba(255, 255, 255, .8);
+            margin-top: .25rem;
+            font-weight: 500;
+        }
+
+        .sec {
+            padding: 3.5rem 1.5rem;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .lbl {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--grape);
+            background: var(--grape-light);
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: .75rem;
+        }
+
+        .ttl {
+            font-size: clamp(20px, 4.5vw, 30px);
+            font-weight: 800;
+            margin-bottom: .5rem;
+            color: var(--txt);
+            line-height: 1.2;
+            letter-spacing: -.4px;
+        }
+
+        .sub {
+            font-size: 16px;
+            color: var(--txt2);
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .urgency-inline {
+            background: linear-gradient(135deg, #fffbeb, #fef3c7);
+            border: 1.5px solid #fcd34d;
+            border-radius: var(--radius);
+            padding: 1.1rem 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 2rem;
+            box-shadow: 0 3px 12px rgba(180, 83, 9, .1);
+        }
+
+        .urgency-inline .ico {
+            font-size: 26px;
+            flex-shrink: 0;
+        }
+
+        .urgency-inline p {
+            font-size: 14.5px;
+            color: var(--amber);
+            font-weight: 600;
+            line-height: 1.5;
+        }
+
+        .kit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px
+        }
+
+        .kit-card {
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1rem;
+            background: var(--white);
+            text-align: center
+        }
+
+        .kit-card .theme-tag {
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .6px;
+            text-transform: uppercase;
+            padding: 3px 8px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: .5rem
+        }
+
+        .tag-sitio {
+            background: #fff3c4;
+            color: #7a5500
+        }
+
+        .tag-ind {
+            background: #d4f0e8;
+            color: #0a5a3e
+        }
+
+        .tag-tira {
+            background: #fde8ea;
+            color: #8a1a28
+        }
+
+        .kit-card .ico {
+            font-size: 24px;
+            display: block;
+            margin-bottom: .4rem
+        }
+
+        .kit-card h4 {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--txt);
+            margin-bottom: .2rem
+        }
+
+        .kit-card p {
+            font-size: 11px;
+            color: var(--txt3);
+            line-height: 1.4
+        }
+
+        .bonus-sec {
+            background: linear-gradient(180deg, #f8f7ff 0%, #fff 100%);
+            padding: 3.5rem 1.5rem;
+        }
+
+        .bonus-inner {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .bonus-total {
+            background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+            border: 1.5px solid #6ee7b7;
+            border-radius: var(--radius);
+            padding: 1rem 1.5rem;
+            text-align: center;
+            margin-bottom: 1.75rem;
+            box-shadow: 0 2px 10px rgba(5, 150, 105, .1);
+        }
+
+        .bonus-total p {
+            font-size: 15px;
+            color: var(--green);
+            font-weight: 700;
+        }
+
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 14px;
+        }
+
+        .bonus-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.25rem 1.35rem;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: transform .22s, box-shadow .22s;
+        }
+
+        .bonus-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .free-ribbon {
+            position: absolute;
+            top: 12px;
+            right: -16px;
+            background: var(--green);
+            color: #fff;
+            font-size: 9.5px;
+            font-weight: 800;
+            padding: 4px 26px;
+            transform: rotate(35deg);
+            letter-spacing: .6px;
+        }
+
+        .bonus-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            display: block;
+            border: 1px solid #efeff6;
+        }
+
+        .bonus-card .ico {
+            display: none;
+        }
+
+        @media (max-width: 480px) {
+            .bonus-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bonus-card img {
+                height: 180px;
+            }
+        }
+
+        .bonus-card h4 {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: var(--txt);
+            margin-bottom: .3rem;
+        }
+
+        .bonus-card p {
+            font-size: 13px;
+            color: var(--txt2);
+            line-height: 1.5;
+            margin-bottom: .4rem;
+        }
+
+        .bonus-card .price-off {
+            font-size: 12px;
+            color: var(--txt3);
+            text-decoration: line-through;
+        }
+
+        .plans-wrap {
+            padding: 3.5rem 1.5rem;
+            background: var(--bg);
+        }
+
+        .plans-inner {
+            max-width: 720px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 2rem;
+            text-align: left;
+        }
+
+        .plan {
+            background: var(--white);
+            border: 1.5px solid var(--border);
+            border-radius: 20px;
+            padding: 1.85rem;
+            box-shadow: var(--shadow-sm);
+            transition: transform .22s, box-shadow .22s;
+        }
+
+        .plan:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .plan.pop {
+            border: 2px solid var(--grape);
+            position: relative;
+            background: linear-gradient(160deg, #fff 0%, #f5f0ff 100%);
+        }
+
+        .pop-tag {
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--grape-dark), var(--grape));
+            color: #fff;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 5px 20px;
+            border-radius: 999px;
+            white-space: nowrap;
+            letter-spacing: .4px;
+            box-shadow: 0 3px 10px rgba(109, 40, 217, .35);
+        }
+
+        .plan-name {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--txt3);
+            margin-bottom: .6rem;
+        }
+
+        .plan-price-old {
+            font-size: 16px;
+            color: #ef4444;
+            text-decoration: line-through;
+            font-weight: 600;
+            margin-bottom: 2px;
+            display: block;
+        }
+
+        .plan-price {
+            font-size: 44px;
+            font-weight: 800;
+            color: var(--green);
+            line-height: 1;
+            letter-spacing: -1px;
+        }
+
+        .plan-price sup {
+            font-size: 18px;
+            vertical-align: super;
+            font-weight: 600;
+            letter-spacing: 0;
+        }
+
+        .plan-once {
+            font-size: 12.5px;
+            color: var(--txt3);
+            margin: .4rem 0 1.25rem;
+        }
+
+        .plan-feats {
+            list-style: none;
+            font-size: 14px;
+            margin-bottom: 1.5rem;
+        }
+
+        .plan-feats li {
+            padding: 7px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+            color: var(--txt2);
+            line-height: 1.5;
+        }
+
+        .plan-feats li::before {
+            content: "✓";
+            color: var(--green);
+            font-weight: 800;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .plan-btn {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+            text-align: center;
+            letter-spacing: .2px;
+        }
+
+        .btn-out {
+            background: var(--grape-light);
+            color: var(--grape-dark);
+            border: 2px solid var(--grape);
+            box-shadow: 0 2px 12px rgba(107, 63, 160, .2);
+        }
+
+        .btn-out:hover {
+            background: var(--grape);
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(107, 63, 160, .4);
+        }
+
+        .btn-fill {
+            background: linear-gradient(135deg, var(--grape) 0%, #8b4fd8 100%);
+            color: #fff;
+            box-shadow: 0 4px 18px rgba(107, 63, 160, .45);
+            animation: pulse-btn 2.2s infinite;
+        }
+
+        .btn-fill:hover {
+            background: linear-gradient(135deg, var(--grape-dark) 0%, var(--grape) 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(107, 63, 160, .55);
+            animation: none;
+        }
+
+        .steps-wrap {
+            background: linear-gradient(145deg, #ede9fe 0%, #e8f0ff 100%);
+            padding: 3.5rem 1.5rem;
+        }
+
+        .steps-inner {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .steps {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 1.25rem;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.25rem;
+            background: var(--white);
+            border: 1px solid rgba(124, 58, 237, .15);
+            border-radius: 18px;
+            padding: 1.25rem 1.5rem;
+            box-shadow: var(--shadow-sm);
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        .step:hover {
+            transform: translateX(4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .step-n {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--grape-dark), var(--grape));
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 800;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(109, 40, 217, .3);
+        }
+
+        .step h4 {
+            font-size: 15.5px;
+            font-weight: 700;
+            color: var(--txt);
+            margin-bottom: .3rem;
+        }
+
+        .step p {
+            font-size: 14px;
+            color: var(--txt2);
+            line-height: 1.6;
+        }
+
+        .testis-wrap {
+            padding: 3.5rem 1.5rem;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .testis {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin-top: 1.25rem;
+        }
+
+        .testi {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 1.35rem 1.4rem;
+            box-shadow: var(--shadow-sm);
+            transition: transform .22s, box-shadow .22s;
+        }
+
+        .testi:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .stars {
+            color: #f59e0b;
+            font-size: 14px;
+            margin-bottom: .5rem;
+            letter-spacing: 1px;
+        }
+
+        .testi-txt {
+            font-size: 14px;
+            color: var(--txt2);
+            line-height: 1.65;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .testi-who {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .av {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--grape-light), #ddd6fe);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--grape-dark);
+            flex-shrink: 0;
+            border: 2px solid var(--border);
+        }
+
+        .testi-name {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--txt);
+        }
+
+        .testi-city {
+            font-size: 12px;
+            color: var(--txt3);
+        }
+
+        .faq-wrap {
+            background: linear-gradient(180deg, #fff 0%, #f8f7ff 100%);
+            padding: 3.5rem 1.5rem;
+        }
+
+        .faq-inner {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .faq {
+            margin-top: 1.25rem;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+            padding: 1.1rem 0;
+            cursor: pointer;
+            transition: padding .2s;
+        }
+
+        .faq-q {
+            font-size: 15.5px;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--txt);
+            gap: 10px;
+        }
+
+        .faq-q::after {
+            content: "+";
+            font-size: 22px;
+            color: var(--grape);
+            flex-shrink: 0;
+            font-weight: 300;
+            line-height: 1;
+            transition: transform .2s;
+        }
+
+        .faq-item.open .faq-q::after {
+            content: "−";
+            transform: rotate(180deg);
+        }
+
+        .faq-a {
+            font-size: 14.5px;
+            color: var(--txt2);
+            margin-top: .5rem;
+            line-height: 1.6;
+            display: none
+        }
+
+        .faq-item.open .faq-a {
+            display: block
+        }
+
+        .urgency-wrap {
+            background: var(--grape-dark);
+            padding: 2.5rem 1.25rem;
+            text-align: center
+        }
+
+        .urgency-wrap h2 {
+            font-size: 20px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: .25rem
+        }
+
+        .urgency-wrap .sub-u {
+            font-size: 13px;
+            color: rgba(255, 255, 255, .65);
+            margin-bottom: 1.25rem
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 1.5rem
+        }
+
+        .tu {
+            background: rgba(255, 255, 255, .12);
+            border: 1px solid rgba(255, 255, 255, .2);
+            border-radius: 10px;
+            padding: .75rem 1.1rem;
+            min-width: 66px
+        }
+
+        .tn {
+            font-size: 34px;
+            font-weight: 800;
+            color: #fff;
+            display: block;
+            line-height: 1
+        }
+
+        .tl {
+            font-size: 9px;
+            color: rgba(255, 255, 255, .55);
+            text-transform: uppercase;
+            letter-spacing: .5px;
+            display: block;
+            margin-top: .2rem
+        }
+
+        .urg-cta {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--grape) 0%, #8b4fd8 100%);
+            color: #fff;
+            font-size: 15px;
+            font-weight: 800;
+            padding: 16px 48px;
+            border-radius: 11px;
+            border: none;
+            cursor: pointer;
+            margin-bottom: .75rem;
+            box-shadow: 0 4px 22px rgba(107, 63, 160, .55);
+            animation: pulse-btn 2s infinite;
+            text-decoration: none;
+        }
+
+        .urg-cta:hover {
+            background: linear-gradient(135deg, var(--grape-dark) 0%, var(--grape) 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(107, 63, 160, .65);
+            animation: none;
+        }
+
+        .guar {
+            font-size: 12px;
+            color: rgba(255, 255, 255, .45)
+        }
+
+        .footer {
+            background: #1c1226;
+            color: rgba(255, 255, 255, .4);
+            text-align: center;
+            padding: 1.25rem;
+            font-size: 11px;
+            line-height: 1.8
+        }
+
+        /* ── MOBILE RESPONSIVE ── */
+        @media (max-width: 480px) {
+            .hero {
+                padding: 2rem .875rem 2.5rem;
+            }
+
+            .hero h1 {
+                font-size: 22px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .hero-cta {
+                font-size: 15px;
+                padding: 14px 28px;
+                width: 100%;
+                display: block;
+            }
+
+            .datas-inner {
+                gap: .5rem;
+            }
+
+            .data-pill {
+                min-width: 120px;
+                padding: .5rem .75rem;
+            }
+
+            .data-pill .day {
+                font-size: 15px;
+            }
+
+            .sec {
+                padding: 2rem .875rem;
+            }
+
+            .vsl-wrap {
+                max-width: 100%;
+            }
+
+            .carousel-slide {
+                flex: 0 0 180px;
+                height: 180px;
+            }
+
+            .plans-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .plan {
+                padding: 1.25rem;
+            }
+
+            .bonus-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .testis {
+                grid-template-columns: 1fr;
+            }
+
+            .timer .tn {
+                font-size: 28px;
+            }
+
+            .tu {
+                min-width: 54px;
+                padding: .6rem .8rem;
+            }
+
+            .urg-cta {
+                padding: 14px 28px;
+                font-size: 14px;
+                width: 90%;
+            }
+
+            .steps-inner,
+            .faq-inner,
+            .bonus-inner,
+            .plans-inner {
+                padding: 0;
+            }
+
+            .badge {
+                font-size: 9px;
+                padding: 3px 9px;
+            }
+        }
+
+        /* ── POPUP PROVA SOCIAL ── */
+        .social-popup {
+            position: fixed;
+            bottom: 24px;
+            left: 20px;
+            z-index: 9999;
+            background: #fff;
+            border: 1px solid #e4e0f0;
+            border-left: 4px solid var(--grape);
+            border-radius: 12px;
+            padding: 12px 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 8px 28px rgba(107, 63, 160, .18);
+            max-width: 290px;
+            width: calc(100vw - 40px);
+            transform: translateY(120px);
+            opacity: 0;
+            transition: transform .45s cubic-bezier(.22, 1, .36, 1), opacity .35s ease;
+            pointer-events: none;
+        }
+
+        .social-popup.sp-show {
+            transform: translateY(0);
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .sp-icon {
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .sp-text {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+            flex: 1;
+        }
+
+        .sp-name {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--txt);
+        }
+
+        .sp-msg {
+            font-size: 12px;
+            color: var(--txt2);
+        }
+
+        .sp-time {
+            font-size: 10px;
+            color: var(--txt3);
+            margin-top: 1px;
+        }
+
+        .sp-close {
+            background: none;
+            border: none;
+            font-size: 18px;
+            color: var(--txt3);
+            cursor: pointer;
+            line-height: 1;
+            padding: 0 2px;
+            flex-shrink: 0;
+        }
+
+        .sp-close:hover {
+            color: var(--txt);
+        }
+
+        @media (max-width: 480px) {
+            .social-popup {
+                left: 12px;
+                bottom: 16px;
+                max-width: calc(100vw - 24px);
+            }
+        }
+
+        /* ── TOP PROMO BAR ── */
+        .top-bar {
+            background: #ef4444;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: .5px;
+            position: relative;
+            z-index: 10000;
+        }
+
+        .testi-img-slide {
+            flex: 0 0 280px;
+            height: auto;
+            max-height: 500px;
+            background: none;
+            border: none;
+            padding: 0;
+            overflow: hidden;
+            display: block;
+        }
+
+        .testi-img-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        @media (max-width: 480px) {
+            .testi-img-slide {
+                flex: 0 0 85%;
+            }
+        }
+    </style>
+
+    <div class="top-bar">
+        ⚠️ A PROMOÇÃO ACABA HOJE: <span id="currentDate"></span>
+    </div>
+
+    <div class="hero">
+        <div class="badge-row">
+            <span class="badge b-sitio">18/04 — Dia do Livro Infantil</span>
+            <span class="badge b-ind">19/04 — Povos Indígenas</span>
+            <span class="badge b-tira">21/04 — Tiradentes</span>
+        </div>
+        <h1>O kit completo de abril para você <em>nunca improvisar</em> em sala de aula</h1>
+        <p>Atividades para colorir, histórias, recortes e muito mais — tudo pronto, tudo bonito, tudo para imprimir
+            agora.</p>
+
+        <!-- VSL 9:16 -->
+        <div class="vsl-wrap">
+            <div class="vsl-box">
+                <script src="https://fast.wistia.com/embed/medias/s0l16u1rsg.jsonp" async></script>
+                <script src="https://fast.wistia.com/assets/external/E-v1.js" async></script>
+                <div class="wistia_embed wistia_async_s0l16u1rsg videoFoam=true"
+                    style="height:100%;position:absolute;top:0;left:0;width:100%"></div>
+            </div>
+        </div>
+
+        <button class="hero-cta">Quero meu kit agora →</button>
+        <div class="trust">
+            <span>Download imediato</span>
+            <span>PDF pronto para imprimir</span>
+            <span>Garantia de 7 dias</span>
+        </div>
+    </div>
+
+    <div class="datas-bar">
+        <div class="datas-inner">
+            <div class="data-pill">
+                <div class="day">18/04</div>
+                <div class="label">Sítio do Picapau Amarelo</div>
+            </div>
+            <div class="data-pill">
+                <div class="day">19/04</div>
+                <div class="label">Dia dos Povos Indígenas</div>
+            </div>
+            <div class="data-pill">
+                <div class="day">21/04</div>
+                <div class="label">Tiradentes — Feriado Nacional</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sec">
+        <div class="urgency-inline">
+            <div class="ico">⏳</div>
+            <p>As datas chegam em dias! Professoras que deixam pra última hora ficam sem tempo de imprimir. Garanta o
+                seu kit agora e chegue na segunda-feira preparada.</p>
+        </div>
+        <div class="lbl">O que está incluído</div>
+        <div class="ttl">DÊ UMA ESPIADINHA 👀</div>
+        <div class="sub">Chega de ficar procurando atividades de última hora — <strong
+                style="color:var(--grape-dark)">já deixei tudo pronto pra você. ✅</strong>
+        </div>
+
+        <!-- CARROSSEL DE FOTOS -->
+        <div class="carousel-wrap">
+            <div class="carousel-track" id="carouselTrack">
+                <div class="carousel-slide">
+                    <img src="VISCONDE.webp" alt="Amostra Visconde"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="BOBBIE GOODS SITIO.webp" alt="Amostra Sítio"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="BOBBIE GOODS EMILIA.webp" alt="Amostra Emília"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="BOBBIE GOD TIRADENTES.webp" alt="Amostra Tiradentes"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="SACI-MONTAR.webp" alt="Amostra Saci"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="MONTAR INDIO.webp" alt="Amostra Índio"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="MONTAR EMILIA.webp" alt="Amostra Montar Emília"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="MONTAR PEDRINHO.webp" alt="Amostra Pedrinho"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="EMILIA.webp" alt="Amostra Emília Personagem"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+                <div class="carousel-slide">
+                    <img src="AMIGO INDIGENA.webp" alt="Amostra Amigo Indígena"
+                        style="width:100%; height:100%; object-fit:cover; border-radius:10px; border: 4px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                </div>
+            </div>
+            <div class="carousel-dots" id="carouselDots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- cards removidos conforme solicitado -->
+    </div>
+
+    <div class="bonus-sec">
+        <div class="bonus-inner">
+            <div class="lbl">Bônus exclusivos — só no plano completo</div>
+            <div class="ttl">Você ainda leva tudo isso de graça</div>
+            <div class="bonus-total">
+                <p>Valor total dos bônus: R$97,00 — inclusos sem custo adicional</p>
+            </div>
+            <div class="bonus-grid">
+                <div class="bonus-card">
+                    <div class="free-ribbon">GRÁTIS</div>
+                    <img src="MASCARAS.webp" alt="Máscaras">
+                    <h4>Máscaras dos personagens</h4>
+                    <p>Emília, Saci e Visconde para dramatização em sala</p>
+                    <div class="price-off">R$ 27,00</div>
+                </div>
+                <div class="bonus-card">
+                    <div class="free-ribbon">GRÁTIS</div>
+                    <img src="CAÇA PALABVRAS.webp" alt="Caça-palavras">
+                    <h4>Caça-palavras temático</h4>
+                    <p>Um por tema — Sítio, Indígenas e Tiradentes</p>
+                    <div class="price-off">R$ 17,00</div>
+                </div>
+                <div class="bonus-card">
+                    <div class="free-ribbon">GRÁTIS</div>
+                    <img src="CARTAZ DECORATIVO.webp" alt="Cartaz">
+                    <h4>Cartaz decorativo</h4>
+                    <p>Pronto para imprimir e enfeitar a sala em abril</p>
+                    <div class="price-off">R$ 27,00</div>
+                </div>
+                <div class="bonus-card">
+                    <div class="free-ribbon">GRÁTIS</div>
+                    <img src="PLANO DE AULA.webp" alt="Plano de Aula">
+                    <h4>Plano de aula sugerido</h4>
+                    <p>Um roteiro pronto para cada data comemorativa</p>
+                    <div class="price-off">R$ 26,00</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="plans-wrap">
+        <div class="plans-inner">
+            <div class="lbl">Escolha seu kit</div>
+            <div class="ttl">Investimento menor que um café</div>
+            <div class="sub">Pague uma vez e baixe na hora — funciona no celular, tablet ou computador</div>
+            <div class="plans-grid">
+                <div class="plan">
+                    <div class="plan-name">Plano Básico</div>
+                    <div class="plan-price-old">De R$ 15,99 por apenas:</div>
+                    <div class="plan-price"><sup>R$</sup>7,99</div>
+                    <div class="plan-once">Pagamento único · download imediato</div>
+                    <ul class="plan-feats">
+                        <li>Atividades Dia dos Povos Indígenas</li>
+                        <li>Atividades Sítio do Picapau Amarelo</li>
+                        <li>Atividades de Tiradentes</li>
+                    </ul>
+                    <button class="plan-btn btn-out">Quero o Plano Básico</button>
+                </div>
+                <div class="plan pop">
+                    <div class="pop-tag">Mais completo — mais indicado</div>
+                    <div class="plan-name">Plano Premium</div>
+                    <div class="plan-price-old">De R$ 29,90 por apenas:</div>
+                    <div class="plan-price"><sup>R$</sup>14,90</div>
+                    <div class="plan-once">Pagamento único · download imediato</div>
+                    <ul class="plan-feats">
+                        <li style="font-weight:800;color:var(--grape-dark);border-bottom:none;padding-bottom:2px">🌿 Dia
+                            dos Povos Indígenas</li>
+                        <li>50 atividades Dia dos Povos Indígenas</li>
+                        <li>Recortes e montagem Dia dos Povos Indígenas <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>Boobie Goods Dia dos Povos Indígenas <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>Lembrancinhas Dia dos Povos Indígenas <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li
+                            style="font-weight:800;color:var(--rose);border-bottom:none;padding-bottom:2px;padding-top:8px">
+                            🦁 Tiradentes</li>
+                        <li>Atividades de Tiradentes <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>Recorte e monte Tiradentes <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>Boobie Goods Tiradentes <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li
+                            style="font-weight:800;color:var(--amber);border-bottom:none;padding-bottom:2px;padding-top:8px">
+                            🎨 Sítio do Picapau Amarelo</li>
+                        <li>Atividades Sítio do Picapau Amarelo</li>
+                        <li>Recorte e montagem — personagens <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>Boobie Goods personagens do Sítio <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>Livro 3D Sítio do Picapau Amarelo <span
+                                style="font-size:10px;background:#fff3c4;color:#7a5500;padding:1px 6px;border-radius:6px;font-weight:700">destaque</span>
+                        </li>
+                        <li>Livro interativo personagens do Sítio <span
+                                style="font-size:10px;background:#fff3c4;color:#7a5500;padding:1px 6px;border-radius:6px;font-weight:700">destaque</span>
+                        </li>
+                        <li
+                            style="font-weight:800;color:var(--teal);border-bottom:none;padding-bottom:2px;padding-top:8px">
+                            📚 Dia Nacional do Livro</li>
+                        <li>Painel Dia Nacional do Livro <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>Painel + lembrancinhas Dia do Livro <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>Plano de aula Dia do Livro Infantil <span
+                                style="font-size:10px;background:#fff3c4;color:#7a5500;padding:1px 6px;border-radius:6px;font-weight:700">destaque</span>
+                        </li>
+                        <li>Atividades lúdicas, recortes e brincadeiras Dia do Livro <span
+                                style="font-size:10px;background:var(--grape-light);color:var(--grape-dark);padding:1px 6px;border-radius:6px;font-weight:700">exclusivo</span>
+                        </li>
+                        <li>✅ Todos os bônus da página inclusos</li>
+                    </ul>
+                    <button class="plan-btn btn-fill">Quero o Plano Premium →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="testis-wrap">
+        <div class="lbl">Depoimentos</div>
+        <div class="ttl">O que professoras estão dizendo</div>
+        <!-- CARROSSEL DE DEPOIMENTOS (IMAGENS) -->
+        <div class="carousel-wrap" style="margin-top: 1.5rem;">
+            <div class="carousel-track" id="testisTrack">
+                <div class="carousel-slide testi-img-slide">
+                    <img src="instagram-dm (10).png" alt="Depoimento Instagram">
+                </div>
+                <div class="carousel-slide testi-img-slide">
+                    <img src="instagram-dm (11).png" alt="Depoimento Instagram">
+                </div>
+                <div class="carousel-slide testi-img-slide">
+                    <img src="instagram-dm (12).png" alt="Depoimento Instagram">
+                </div>
+                <div class="carousel-slide testi-img-slide">
+                    <img src="instagram-dm (13).png" alt="Depoimento Instagram">
+                </div>
+                <div class="carousel-slide testi-img-slide">
+                    <img src="instagram-dm (14).png" alt="Depoimento Instagram">
+                </div>
+                <div class="carousel-slide testi-img-slide">
+                    <img src="whatsapp-chat (3).png" alt="Depoimento WhatsApp">
+                </div>
+                <div class="carousel-slide testi-img-slide">
+                    <img src="whatsapp-chat (4).png" alt="Depoimento WhatsApp">
+                </div>
+            </div>
+            <div class="carousel-dots" id="testisDots">
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="faq-wrap">
+        <div class="faq-inner">
+            <div class="lbl">Dúvidas</div>
+            <div class="ttl">Perguntas frequentes</div>
+            <div class="faq">
+                <div class="faq-item" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Como recebo o material após a compra?</div>
+                    <div class="faq-a">Imediatamente! Após o pagamento você recebe o link de download direto no e-mail.
+                        É só clicar, baixar e imprimir.</div>
+                </div>
+                <div class="faq-item" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Em que formato vem o material?</div>
+                    <div class="faq-a">Tudo em PDF de alta qualidade, pronto para imprimir em qualquer impressora —
+                        colorido ou preto e branco.</div>
+                </div>
+                <div class="faq-item" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Posso usar numa impressora comum?</div>
+                    <div class="faq-a">Sim! Os arquivos foram feitos para funcionar em qualquer impressora doméstica ou
+                        de xerox. Tamanho A4 padrão.</div>
+                </div>
+                <div class="faq-item" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Posso imprimir para toda a turma?</div>
+                    <div class="faq-a">Sim, a licença permite imprimir para uso em sala de aula. Não é permitida a
+                        revenda ou distribuição digital do material.</div>
+                </div>
+                <div class="faq-item" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Existe garantia?</div>
+                    <div class="faq-a">Sim! 7 dias de garantia total. Se por qualquer motivo você não ficar satisfeita,
+                        devolvemos 100% do valor pago.</div>
+                </div>
+                <div class="faq-item" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Para qual faixa etária é indicado?</div>
+                    <div class="faq-a">O material foi pensado para Educação Infantil e Ensino Fundamental I — do Pré ao
+                        5º ano. Textos adaptados por nível.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="urgency-wrap">
+        <h2>⏰ As datas chegam em dias!</h2>
+        <p class="sub-u">Garanta seu kit agora e chegue preparada na segunda-feira</p>
+        <div class="timer">
+            <div class="tu"><span class="tn" id="tm">10</span><span class="tl">min</span></div>
+            <div class="tu"><span class="tn" id="ts">00</span><span class="tl">seg</span></div>
+        </div>
+        <button class="urg-cta">Garantir meu kit agora →</button><br>
+        <div class="guar">🛡️ Garantia de 7 dias · Pagamento seguro · Download imediato</div>
+    </div>
+
+    <!-- POPUP PROVA SOCIAL -->
+    <div id="socialPopup" class="social-popup" aria-live="polite">
+        <div class="sp-icon">🛒</div>
+        <div class="sp-text">
+            <span class="sp-name" id="spName">Ana Lima</span>
+            <span class="sp-msg">acabou de garantir o kit!</span>
+            <span class="sp-time" id="spTime">agora mesmo</span>
+        </div>
+        <button class="sp-close" onclick="document.getElementById('socialPopup').classList.remove('sp-show')"
+            aria-label="Fechar">&times;</button>
+    </div>
+
+    <div class="footer">
+        © 2026 Kit Abril na Escola. Todos os direitos reservados.<br>
+        Este site não é afiliado ao Facebook ou qualquer entidade do Facebook.
+    </div>
+
+    <script>
+        let t = 600;
+        function tick() {
+            if (t <= 0) t = 600;
+            document.getElementById('tm').textContent = String(Math.floor(t / 60)).padStart(2, '0');
+            document.getElementById('ts').textContent = String(t % 60).padStart(2, '0');
+            t--;
+        }
+        tick(); setInterval(tick, 1000);
+        document.querySelectorAll('.faq-item').forEach(el => el.addEventListener('click', () => el.classList.toggle('open')));
+
+        // Função Universal para Carrosséis
+        function initCarousel(trackId, dotsId) {
+            const track = document.getElementById(trackId);
+            const dots = document.querySelectorAll(`#${dotsId} span`);
+            if (!track || !dots.length) return;
+
+            let isPaused = false;
+            let currentIdx = 0;
+
+            function scrollNext() {
+                if (isPaused) return;
+                const slides = track.querySelectorAll('.carousel-slide');
+                if (!slides.length) return;
+
+                const slideW = slides[0].offsetWidth + 10; // 10 é o gap
+                currentIdx = (currentIdx + 1) % slides.length;
+
+                track.scrollTo({
+                    left: currentIdx * slideW,
+                    behavior: 'smooth'
+                });
+            }
+
+            let interval = setInterval(scrollNext, 3000);
+
+            // Pausar ao interagir
+            track.addEventListener('mouseenter', () => isPaused = true);
+            track.addEventListener('mouseleave', () => isPaused = false);
+            track.addEventListener('touchstart', () => isPaused = true);
+            track.addEventListener('touchend', () => {
+                setTimeout(() => isPaused = false, 2000);
+            });
+
+            // Sincronizar dots
+            track.addEventListener('scroll', () => {
+                const slides = track.querySelectorAll('.carousel-slide');
+                if (!slides.length) return;
+                const slideW = slides[0].offsetWidth + 10;
+                const idx = Math.round(track.scrollLeft / slideW);
+                currentIdx = idx;
+                dots.forEach((d, i) => {
+                    d.classList.toggle('active', i === idx);
+                });
+            });
+        }
+
+        // Inicializar ambos os carrosséis
+        initCarousel('carouselTrack', 'carouselDots');
+        initCarousel('testisTrack', 'testisDots');
+
+        // Data Dinâmica no Topo
+        const dateSpan = document.getElementById('currentDate');
+        if (dateSpan) {
+            const now = new Date();
+            const options = { day: '2-digit', month: 'long', year: 'numeric' };
+            dateSpan.textContent = now.toLocaleDateString('pt-BR', options);
+        }
+
+        // ── POPUP PROVA SOCIAL ──
+        const spNames = [
+            'Ana Lima', 'Fernanda Rocha', 'Carla Mendes', 'Juliana Souza', 'Patrícia Alves',
+            'Mariana Costa', 'Beatriz Nunes', 'Camila Ferreira', 'Larissa Oliveira', 'Renata Borges',
+            'Simone Teixeira', 'Daniela Pires', 'Vanessa Moura', 'Isabela Ramos', 'Letícia Figueiredo',
+            'Rodrigo Santana', 'Lucas Pereira', 'Gustavo Lima', 'Felipe Martins', 'Eduardo Ribeiro',
+            'Pedro Carvalho', 'Mateus Gomes', 'Rafael Barbosa', 'Bruno Azevedo', 'Thiago Correia',
+            'Diego Melo', 'André Vieira', 'Caio Nascimento', 'João Pinheiro', 'Samuel Araújo'
+        ];
+        const spTimes = ['agora mesmo', 'há 1 minuto', 'há 2 minutos', 'há 3 minutos', 'há 5 minutos', 'há 7 minutos'];
+        const popup = document.getElementById('socialPopup');
+
+        function showPopup() {
+            const name = spNames[Math.floor(Math.random() * spNames.length)];
+            const time = spTimes[Math.floor(Math.random() * spTimes.length)];
+            const nameEl = document.getElementById('spName');
+            const timeEl = document.getElementById('spTime');
+            if (nameEl && timeEl) {
+                nameEl.textContent = name;
+                timeEl.textContent = time;
+                popup.classList.add('sp-show');
+                setTimeout(() => popup.classList.remove('sp-show'), 4500);
+            }
+        }
+
+        // Primeira aparição após 4s, depois a cada 12–20s
+        setTimeout(() => {
+            showPopup();
+            setInterval(showPopup, 12000 + Math.random() * 8000);
+        }, 4000);
+    </script>
