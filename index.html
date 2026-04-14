@@ -226,6 +226,7 @@
             justify-content: center;
             gap: 8px;
             scroll-snap-align: start;
+            scroll-snap-stop: always;
             color: var(--grape-dark);
             font-size: 12px;
             font-weight: 600;
@@ -1627,31 +1628,38 @@
             if (!track || !dots.length) return;
 
             let isPaused = false;
-            let currentIdx = 0;
 
             function scrollNext() {
                 if (isPaused) return;
                 const slides = track.querySelectorAll('.carousel-slide');
                 if (!slides.length) return;
 
-                const slideW = slides[0].offsetWidth + 10; // 10 é o gap
-                currentIdx = (currentIdx + 1) % slides.length;
+                const slideW = slides[0].offsetWidth + 10;
+                // Calcula o próximo índice baseado na posição atual real
+                const currentScroll = track.scrollLeft;
+                const currentIdx = Math.round(currentScroll / slideW);
+                let nextIdx = (currentIdx + 1) % slides.length;
 
                 track.scrollTo({
-                    left: currentIdx * slideW,
+                    left: nextIdx * slideW,
                     behavior: 'smooth'
                 });
             }
 
-            let interval = setInterval(scrollNext, 3000);
+            let autoScroll = setInterval(scrollNext, 3000);
 
             // Pausar ao interagir
-            track.addEventListener('mouseenter', () => isPaused = true);
-            track.addEventListener('mouseleave', () => isPaused = false);
-            track.addEventListener('touchstart', () => isPaused = true);
+            const pause = () => isPaused = true;
+            const resume = () => {
+                isPaused = false;
+            };
+
+            track.addEventListener('mouseenter', pause);
+            track.addEventListener('mouseleave', resume);
+            track.addEventListener('touchstart', pause, { passive: true });
             track.addEventListener('touchend', () => {
-                setTimeout(() => isPaused = false, 2000);
-            });
+                setTimeout(resume, 4000); // Espera 4s após o toque para voltar a girar
+            }, { passive: true });
 
             // Sincronizar dots
             track.addEventListener('scroll', () => {
@@ -1659,7 +1667,6 @@
                 if (!slides.length) return;
                 const slideW = slides[0].offsetWidth + 10;
                 const idx = Math.round(track.scrollLeft / slideW);
-                currentIdx = idx;
                 dots.forEach((d, i) => {
                     d.classList.toggle('active', i === idx);
                 });
